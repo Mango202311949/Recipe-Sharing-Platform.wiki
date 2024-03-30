@@ -2,41 +2,78 @@
 In the new age of culinary universe, the sharing of recipes from generation to generation has evolved from a personal exchange to a global phenomenon facilitated by digital platforms, Our recipe sharing platform aims to take advantage of the power of technology and use it to create a dynamic and engaging space where cooking enthusiasts, food bloggers, professional chefs, home cooks alike, and even gym rats can come together to discover, share, and celebrate their love for food, as every human on the planet share an interest with each other, which is, the love for food.
 
 # Functional Requirements
-1. Recipe Discovery:
-* Users shall be able to search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings.
-* The system shall provide filters and sorting options to facilitate easy recipe discovery.
 
-2. Recipe Interaction:
-* Users shall be able to rate and review recipes.
-* The platform shall allow users to bookmark or save recipes they find interesting for future reference.
+1. Users shall be able to search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings.
 
-3. Notification System:
-* The platform shall have a notification system to alert users about new comments on recipes and other relevant activities.
+2. The system shall provide filters and sorting options to facilitate easy recipe discovery.
 
-4. Integration with External Platforms:
-* Users shall have the option to share recipes on external social media platforms.
-* Integration with popular social media platforms like Facebook, Twitter, and Instagram shall be provided.
+3. Users shall be able to rate and review recipes.
 
-5. Accessibility:
-* The platform shall be accessible across different devices such as desktops, laptops, tablets, and smartphones.
-* It shall be compatible with major web browsers to ensure a seamless user experience.
+4. The platform shall allow users to bookmark or save recipes they find interesting for future reference.
 
-6. Security Measures:
-* The system shall employ security measures to protect user data and prevent unauthorized access.
-* This shall include encryption of sensitive information and regular security audits to identify and address vulnerabilities.
+5. The platform shall have a notification system to alert users about new comments on recipes and other relevant activities.
 
-7. Reporting and Moderation:
-* Users shall have the ability to report inappropriate content or behavior.
-* The platform shall have moderators who can review reported content and take appropriate actions such as removing offensive material.
+6. The platform shall be accessible across different OS such as IOS, Android devices.
 
-8. Analytics and Insights:
-* The system shall provide analytics and insights to administrators to understand user behavior, popular recipes, and areas for improvement.
-* This data shall be used to enhance the platform's features and user experience over time.
+7. It shall be compatible with major web browsers to ensure a seamless user experience.
+
 
 # Quality Attributes
 1. The platform shall prioritize a visually stunning design to effectively showcase recipes.
+
 2. All images on the platform shall be high-quality, while maintaining optimized loading times for a seamless user experience.
-1. The platform shall provide intuitive navigation to facilitate easy exploration of recipes and related content.
-1. Information on the platform shall be presented in a clear and concise manner to ensure easy comprehension by users.
-1. The platform shall incorporate accessibility features, such as alternative text for images and keyboard navigation, to accommodate users with disabilities.
+
+3. The platform shall provide intuitive navigation to facilitate easy exploration of recipes and related content.
+
+4. Information on the platform shall be presented in a clear and concise manner to ensure easy comprehension by users.
+
+5. The platform shall incorporate accessibility features, such as alternative text for images and keyboard navigation, to accommodate users with disabilities.
+
+
+# Constraints
+1. Development must align with the capabilities and constraints of the Flutter framework and its packages.
+
+2. Compatibility with existing Flutter packages and libraries.
+
+3. Development costs should be kept within a specified budget.
+
+# Actors / Roles
+1. Recipe Contributors:
+* Description: Users who contribute their own recipes to the platform to share with the community.
+
+* Roles:
+* Sara: An enthusiastic home cook who loves sharing her favorite recipes and cooking tips with others.
+* Ayman: A professional chef passionate about sharing his culinary creations and expertise with a wider audience.
+
+2. Recipe Explorers:
+* Description: Users who search for and explore recipes on the platform for cooking inspiration and guidance.
+
+* Roles:
+* Nour: A busy parent looking for quick and nutritious recipes to prepare for her family's meals.
+* Ahmad: An aspiring chef eager to discover new cooking techniques and flavor combinations through recipes shared on the platform.
+
+
+# Assumptions
+1. User Engagement:
+* Assumption: Users are enthusiastic about discovering new recipes and engaging with the platform's content.
+
+2. Recipe Quality:
+* Assumption: Recipes shared on the platform meet high standards of accuracy and creativity.
+
+3. Platform Stability:
+* Assumption: The platform operates reliably with minimal downtime, ensuring a seamless user experience.
+
+4. Accessibility:
+* Assumption: The platform is designed with accessibility features to accommodate users with varying needs.
+
+5. Recipe Diversity:
+* Assumption: The platform offers a diverse range of recipes to cater to different tastes and preferences.
+
+6. Community Engagement:
+* Assumption: Users actively participate in the platform's community, contributing feedback and ratings.
+
+
+
+
+
 
