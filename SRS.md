@@ -32,3 +32,11 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 8. Analytics and Insights:
 * The system shall provide analytics and insights to administrators to understand user behavior, popular recipes, and areas for improvement.
 * This data shall be used to enhance the platform's features and user experience over time.
+
+# Quality Attributes
+1. The platform shall prioritize a visually stunning design to effectively showcase recipes.
+2. All images on the platform shall be high-quality, while maintaining optimized loading times for a seamless user experience.
+1. The platform shall provide intuitive navigation to facilitate easy exploration of recipes and related content.
+1. Information on the platform shall be presented in a clear and concise manner to ensure easy comprehension by users.
+1. The platform shall incorporate accessibility features, such as alternative text for images and keyboard navigation, to accommodate users with disabilities.
+
