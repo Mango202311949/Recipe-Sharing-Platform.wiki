@@ -38,14 +38,14 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 3. Development costs should be kept within a specified budget.
 
 # Actors / Roles
-1. Recipe Contributors:
+**1. Recipe Contributors:**
 * Description: Users who contribute their own recipes to the platform to share with the community.
 
 * Roles:
 * Sara: An enthusiastic home cook who loves sharing her favorite recipes and cooking tips with others.
 * Ayman: A professional chef passionate about sharing his culinary creations and expertise with a wider audience.
 
-2. Recipe Explorers:
+**2. Recipe Explorers:**
 * Description: Users who search for and explore recipes on the platform for cooking inspiration and guidance.
 
 * Roles:
@@ -54,22 +54,22 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 
 
 # Assumptions
-1. User Engagement:
+**1. User Engagement:**
 * Assumption: Users are enthusiastic about discovering new recipes and engaging with the platform's content.
 
-2. Recipe Quality:
+**2. Recipe Quality:**
 * Assumption: Recipes shared on the platform meet high standards of accuracy and creativity.
 
-3. Platform Stability:
+**3. Platform Stability:**
 * Assumption: The platform operates reliably with minimal downtime, ensuring a seamless user experience.
 
-4. Accessibility:
+**4. Accessibility:**
 * Assumption: The platform is designed with accessibility features to accommodate users with varying needs.
 
-5. Recipe Diversity:
+**5. Recipe Diversity:**
 * Assumption: The platform offers a diverse range of recipes to cater to different tastes and preferences.
 
-6. Community Engagement:
+**6. Community Engagement:**
 * Assumption: Users actively participate in the platform's community, contributing feedback and ratings.
 
 
