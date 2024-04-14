@@ -16,6 +16,9 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 * Nour: A busy parent looking for quick and nutritious recipes to prepare for her family's meals.
 * Ahmad: An aspiring chef eager to discover new cooking techniques and flavor combinations through recipes shared on the platform.
 
+# Use Cases
+
+![Untitled Diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/4c4a0aef-eec6-40c7-b96f-69a8b64e5a71)
 
 
 # Functional Requirements
