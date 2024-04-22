@@ -1,42 +1,42 @@
 # Data Models
 
-* **User Attributes:**
-1. Username
-1. Role (Contributor or Explorer)
-1. Profile Picture
-1. Bio
-1. Registration Date
+**1. User Attributes:**
+* Username
+* Role (Contributor or Explorer)
+* Profile Picture
+* Bio
+* Registration Date
 
-* **Recipe Attributes:**
-1. RecipeID (Primary Key)
-1. Title
-1. Description
-1. Ingredients (Stored as a list or separate table)
-1. Instructions
-1. Image(s)
-1. Average Rating
-1. Total Ratings
-1. Total Comments
-1. Contributor (Reference to User entity)
-1. Creation Date
+**2. Recipe Attributes:**
+* RecipeID (Primary Key)
+* Title
+* Description
+* Ingredients (Stored as a list or separate table)
+* Instructions
+* Image(s)
+* Average Rating
+* Total Ratings
+* Total Comments
+* Contributor (Reference to User entity)
+* Creation Date
 
-* **Ingredient Attributes:**
-1. IngredientID (Primary Key)
-1. Name
-1. Description (optional)
-
-
-* **Rating Attributes:**
-1. RatingID (Primary Key)
-1. Recipe (Reference to Recipe entity)
-1. User (Reference to User entity)
-1. Score (1 to 5)
-1. Date
+**3. Ingredient Attributes:**
+* IngredientID (Primary Key)
+* Name
+* Description (optional)
 
 
-* **Comment Attributes:**
-1. CommentID (Primary Key)
-1. Recipe (Reference to Recipe entity)
-1. User (Reference to User entity)
-1. Content
-1. Date
+**4. Rating Attributes:**
+* RatingID (Primary Key)
+* Recipe (Reference to Recipe entity)
+* User (Reference to User entity)
+* Score (1 to 5)
+* Date
+
+
+**5. Comment Attributes:**
+* CommentID (Primary Key)
+* Recipe (Reference to Recipe entity)
+* User (Reference to User entity)
+* Content
+* Date
