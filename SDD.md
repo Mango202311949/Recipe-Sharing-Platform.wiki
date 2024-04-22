@@ -40,3 +40,8 @@
 * User (Reference to User entity)
 * Content
 * Date
+
+
+# ERD 
+![SDD Mango drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/ac3f70f3-d9ae-4057-b4cf-722c7743c985)
+
