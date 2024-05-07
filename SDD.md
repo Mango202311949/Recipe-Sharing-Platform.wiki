@@ -46,7 +46,7 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 * Data is organized into collections and documents to facilitate efficient retrieval and storage.
 
 ### Interactions
-![2 drawio](C:\Users\moh_m\Downloads\2.drawio.png)
+![2 drawio]("C:\Users\moh_m\Downloads\2.drawio.png")
 
 
 
