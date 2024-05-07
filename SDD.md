@@ -24,7 +24,7 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 ### Overview
 ![1 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/936435cf-de16-4a5f-8789-f95e4fdb1ac3)
 
-### Components
+# Components
 **1. Client:**
 * The client component represents the user interface through which users interact with the system.
 * It includes web and mobile interfaces developed using Flutter for cross-platform compatibility.
@@ -45,8 +45,14 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 * Utilizes MongoDB, a NoSQL database, for its flexibility and scalability.
 * Data is organized into collections and documents to facilitate efficient retrieval and storage.
 
-### Interactions
-![2 drawio]("C:\Users\moh_m\Downloads\2.drawio.png")
+# Interactions
+![2 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/25a60994-858a-4562-9153-f351dcd1a770)
+
+### **In this diagram:**
+* The "Client" represents the user interface, either a web interface or a mobile application, where users interact with the Recipe Sharing Platform.
+* The "Frontend Server" acts as an intermediary between the client and the backend server. It handles user requests, authentication, and serves static assets such as HTML, CSS, and JavaScript files.
+* The "Backend Server" is responsible for processing business logic, data manipulation, and database interactions. It receives requests from the frontend server, interacts with the database as necessary, and sends back responses to the frontend server.
+* The "Database" stores all user data, including recipes, user profiles, and authentication credentials. It handles data storage, retrieval, and manipulation.
 
 
 
@@ -56,49 +62,6 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 
 # Data Models
 
-
-**1. User Attributes:**
-* Username
-* Role (Contributor or Explorer)
-* Profile Picture
-* Bio
-* Registration Date
-
-**2. Recipe Attributes:**
-* RecipeID (Primary Key)
-* Title
-* Description
-* Ingredients (Stored as a list or separate table)
-* Instructions
-* Image(s)
-* Average Rating
-* Total Ratings
-* Total Comments
-* Contributor (Reference to User entity)
-* Creation Date
-
-**3. Ingredient Attributes:**
-* IngredientID (Primary Key)
-* Name
-* Description (optional)
-
-
-**4. Rating Attributes:**
-* RatingID (Primary Key)
-* Recipe (Reference to Recipe entity)
-* User (Reference to User entity)
-* Score (1 to 5)
-* Date
-
-
-**5. Comment Attributes:**
-* CommentID (Primary Key)
-* Recipe (Reference to Recipe entity)
-* User (Reference to User entity)
-* Content
-* Date
-
-
-# ERD 
+## ERD 
 ![SDD Mango drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/ac3f70f3-d9ae-4057-b4cf-722c7743c985)
 
