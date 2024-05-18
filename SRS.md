@@ -2,7 +2,7 @@
 1. [Introduction](#Introduction) 
 2. [Actors \ Roles](#Actors-\-Roles)
 3. [Use Cases](#Use-Cases)
-4. [Context Diagram](#heading-4) 
+4. [Context Diagram](#Context-Diagram) 
 5. [Functional Requirements](#Functional-Requirements)
 6. [Quality Attributes](#Quality-Attributes)
 7. [Constraints](#Constraints) 
