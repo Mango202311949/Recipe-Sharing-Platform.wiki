@@ -1,5 +1,7 @@
-Table of Contents
-1.[Introduction](#Introduction)
+# Table of Contents
+1. [Introduction](#Introduction)
+2. [Purpose](#Purpose)
+3. [Scope](#Scope)
 
 # Introduction
 
