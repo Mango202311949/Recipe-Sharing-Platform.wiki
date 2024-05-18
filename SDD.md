@@ -3,6 +3,8 @@
 2. [Purpose](#Purpose)
 3. [Scope](#Scope)
 4. [Architectural Design](#Architectural-Design)
+5. [Data Design](#Data-Design)
+5. [UI Design](#UI-Design)
   
 
 # Introduction
@@ -63,11 +65,23 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 
 
 
-
-
-
-# Data Models
+# Data Design
 
 ## ERD 
 ![SDD Mango drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/ac3f70f3-d9ae-4057-b4cf-722c7743c985)
+
+# UI Design
+
+## App Map
+
+
+## Wire Frame
+
+
+## Mock Up
+
+
+## Prototype
+
+
 
