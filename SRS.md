@@ -4,9 +4,9 @@
 3. [Use Cases](#Use-Cases)
 4. [Context Diagram](#heading-4) 
 5. [Functional Requirements](#Functional-Requirements)
-6. [Quality Attributes](#heading-6)
-7. [Constraints](#heading-7) 
-8. [Assumptions](#heading-8)
+6. [Quality Attributes](#Quality-Attributes)
+7. [Constraints](#Constraints) 
+8. [Assumptions](#Assumptions)
 
 
 # Introduction
