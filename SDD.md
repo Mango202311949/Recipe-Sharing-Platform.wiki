@@ -2,6 +2,8 @@
 1. [Introduction](#Introduction)
 2. [Purpose](#Purpose)
 3. [Scope](#Scope)
+4. [Architectural Design](#Architectural-Design)
+  4.1. [Overview](#Overview)
 
 # Introduction
 
