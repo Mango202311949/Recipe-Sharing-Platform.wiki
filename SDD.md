@@ -2,9 +2,11 @@
 1. [Introduction](#Introduction)
 2. [Purpose](#Purpose)
 3. [Scope](#Scope)
-4. [Architectural Design](#Architectural-Design)
-5. [Data Design](#Data-Design)
+4. [Data Design](#Data-Design)
 5. [UI Design](#UI-Design)
+6. [Architectural Design](#Architectural-Design)
+
+
   
 
 # Introduction
@@ -26,8 +28,37 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 * User interface design and interaction flows.
 * Security considerations and measures.
 
+# Data Design
+
+## ERD 
+![SDD Mango drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/ac3f70f3-d9ae-4057-b4cf-722c7743c985)
+
 
 * Testing strategy and deployment plan.
+
+
+### **In this diagram:**
+* The "Client" represents the user interface, either a web interface or a mobile application, where users interact with the Recipe Sharing Platform.
+* The "Frontend Server" acts as an intermediary between the client and the backend server. It handles user requests, authentication, and serves static assets such as HTML, CSS, and JavaScript files.
+* The "Backend Server" is responsible for processing business logic, data manipulation, and database interactions. It receives requests from the frontend server, interacts with the database as necessary, and sends back responses to the frontend server.
+* The "Database" stores all user data, including recipes, user profiles, and authentication credentials. It handles data storage, retrieval, and manipulation.
+
+
+
+
+
+# UI Design
+
+## App Map
+
+
+## Wire Frame
+
+
+## Mock Up
+
+
+## Prototype
 
 # Architectural Design
 ## Overview
@@ -55,33 +86,6 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 
 ## Interactions
 ![2 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/25a60994-858a-4562-9153-f351dcd1a770)
-
-### **In this diagram:**
-* The "Client" represents the user interface, either a web interface or a mobile application, where users interact with the Recipe Sharing Platform.
-* The "Frontend Server" acts as an intermediary between the client and the backend server. It handles user requests, authentication, and serves static assets such as HTML, CSS, and JavaScript files.
-* The "Backend Server" is responsible for processing business logic, data manipulation, and database interactions. It receives requests from the frontend server, interacts with the database as necessary, and sends back responses to the frontend server.
-* The "Database" stores all user data, including recipes, user profiles, and authentication credentials. It handles data storage, retrieval, and manipulation.
-
-
-
-
-# Data Design
-
-## ERD 
-![SDD Mango drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/ac3f70f3-d9ae-4057-b4cf-722c7743c985)
-
-# UI Design
-
-## App Map
-
-
-## Wire Frame
-
-
-## Mock Up
-
-
-## Prototype
 
 
 # Dependencies
