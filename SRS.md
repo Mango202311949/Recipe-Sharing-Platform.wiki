@@ -1,4 +1,4 @@
-# table of content
+# Table of Content
 1. [Introduction](#Introduction) 
 2. [Actors / Roles](#Actors-/-Roles)
 3. [Use Cases](#Use-Cases)
