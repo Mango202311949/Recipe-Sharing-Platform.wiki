@@ -31,6 +31,10 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 
 ![Untitled Diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/4c4a0aef-eec6-40c7-b96f-69a8b64e5a71)
 
+# Context Diagram
+![context diagram drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/d3d0087d-c41d-46ec-85cf-6764a31e4054)
+
+
 
 # Functional Requirements
 
