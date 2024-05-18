@@ -1,6 +1,6 @@
 # Table of Content
 1. [Introduction](#Introduction) 
-2. [Actors / Roles](#Actors-/-Roles)
+2. [Actors and Roles](#Actors-/-Roles)
 3. [Use Cases](#Use-Cases)
 4. [Context Diagram](#heading-4) 
 5. [Functional Requirements](#Functional-Requirements)
