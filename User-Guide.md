@@ -22,7 +22,9 @@ Encourage users to actively engage with the platform by searching recipes, ratin
 Make the platform accessible to users across different devices and skill levels, to make sure that everyone can easily access and enjoy the Recipe Sharing Platform.
 
 ## Target Audience and Prerequisites
+### Target Audience
 The target audience for this website is tailored for Cooking Enthusiasts or Anyone with an interest in cooking, whether they are professional chefs, home cooks, or culinary enthusiasts, seeking inspiration, new recipes.
+### Prerequisites
 For the Prerequisites, users should have access to the platform either through a web browser.
 Users should be comfortable with basic computer operations such as navigating websites, using search functions, and interacting with user interfaces.
 A stable internet connection is necessary to access the Recipe Sharing Platform and utilize its features effectively.
