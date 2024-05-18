@@ -1,3 +1,6 @@
+Table of Contents
+1.[Introduction](#Introduction)
+
 # Introduction
 
 The Software Design Description (SDD) provides a detailed overview of the design and architecture of the Recipe Sharing Platform. This document serves as a blueprint for the development team, outlining the structure, components, and interactions within the system. By detailing the design decisions and rationale behind the development process, the SDD aims to ensure a cohesive and scalable solution that aligns with the requirements outlined in the Software Requirements Specification (SRS).
