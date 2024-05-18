@@ -84,4 +84,13 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 ## Prototype
 
 
+# Dependencies
+
+## External Libraries
+
+
+## Services
+
+
+
 
