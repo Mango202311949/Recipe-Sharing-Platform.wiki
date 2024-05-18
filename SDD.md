@@ -28,10 +28,9 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 * Testing strategy and deployment plan.
 
 # Architectural Design
-### Overview
+## Overview
 ![1 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/936435cf-de16-4a5f-8789-f95e4fdb1ac3)
-
-# Components
+## Components
 **1. Client:**
 * The client component represents the user interface through which users interact with the system.
 * It includes web and mobile interfaces developed using Flutter for cross-platform compatibility.
@@ -52,7 +51,7 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 * Utilizes MongoDB, a NoSQL database, for its flexibility and scalability.
 * Data is organized into collections and documents to facilitate efficient retrieval and storage.
 
-# Interactions
+## Interactions
 ![2 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/25a60994-858a-4562-9153-f351dcd1a770)
 
 ### **In this diagram:**
