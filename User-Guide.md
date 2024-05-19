@@ -47,19 +47,28 @@ The main interface of the Recipe Sharing Platform is designed to be intuitive an
 ### Home Screen
 - Welcome message introducing the platform.
 - Navigation bar to access different sections.
+![home](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/9e8b24f6-f94f-4897-936b-6db9404986ed)
+
 
 ### Search Screen
 - Search bar for entering keywords.
 - Filter options to narrow down search results by cuisine, dietary preferences, and ingredients.
 - Display of search results matching the criteria.
+![search1 ](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/9a3f6d5c-8799-4fa4-ba54-d1b7ba07c1bc)
+![search 2](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/3be657e8-584b-4365-addd-346fe0f14baf)
 
 ### Recipe Details Screen
 - Detailed view of selected recipe, including title, image, description, ingredients, and instructions.
 - Options to bookmark the recipe or rate it.
+![bookmark 1 ](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/46117d08-885d-47d1-aedc-b40f028324ca)
+![rate](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/4b59c5cd-a2cf-4d8c-93c4-ecaf09b8326a)
 
 ### Bookmarked Recipes Screen
 - List of all recipes the user has bookmarked.
 - Links to detailed views of bookmarked recipes.
+![bookmark 1 ](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/46117d08-885d-47d1-aedc-b40f028324ca)
+
+![bookmark 2](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/9559c851-2d84-486d-b991-51b8717a1a75)
 
 ## Data Input and Output
 
