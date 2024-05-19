@@ -103,10 +103,28 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 
 # Dependencies
 
+The Recipe Sharing Platform depends on various software and technologies to function properly, including:
+
+- **Web browsers:** Users need compatible web browsers to access the platform's web interface.
+- **Operating systems:** The platform should be compatible with major operating systems such as Windows, macOS, iOS, and Android.
+- **Internet connection:** Users require a stable internet connection to access the platform and its features.
+
 ## External Libraries
 
+The development of the Recipe Sharing Platform utilizes several external libraries and frameworks, including:
+
+- **Flutter:** Used for developing cross-platform mobile interfaces.
+- **Node.js and Express.js:** Employed for building the frontend and backend servers.
+- **MongoDB:** Chosen as the database management system for storing user data and recipes.
+- **Draw.io:** Utilized for creating diagrams such as ERD, conceptual diagrams, and architectural overviews.
 
 ## Services
+
+The Recipe Sharing Platform integrates with external services and APIs to enhance its functionality, such as:
+
+- **Firebase Authentication:** Used for user authentication and authorization.
+- **Cloudinary:** Employed for image storage and management, particularly for recipe images.
+- **Google Maps API:** Integrated for location-based features, such as searching for recipes by cuisine.
 
 
 
