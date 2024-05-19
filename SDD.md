@@ -31,7 +31,11 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 # Data Design
 
 ## ERD 
-![SDD Mango drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/ac3f70f3-d9ae-4057-b4cf-722c7743c985)
+![ERD](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/bfcc33ef-f7bb-4657-9e74-a966d84806e9)
+
+## Conceptual Diagram
+![conceptual diagram ](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/a200638b-04bd-4072-af28-9fe3fccc1e34)
+
 
 
 * Testing strategy and deployment plan.
@@ -50,19 +54,31 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 # UI Design
 
 ## App Map
+![app map](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/5c567d14-e4a5-46cd-850f-4ca28b436a0d)
 
 
-## Wire Frame
+## Wireframe
+![wireframe](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/6b77741b-8a57-4867-aa6c-0a7c3968ce9c)
 
 
-## Mock Up
+## MockUp
+![mokeup1](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/dd02624f-4705-45e1-b5bc-38634d905afa)
 
 
 ## Prototype
+![prototype](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/e35ed9e1-ce2a-4870-826e-85a37b1ef483)
+
 
 # Architectural Design
 ## Overview
 ![1 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/936435cf-de16-4a5f-8789-f95e4fdb1ac3)
+
+## Class Diagram
+![class diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/e6f5af68-77e7-40e1-9727-22030be318ec)
+
+## Sequence Diagram
+![sequence diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/dcf1e1e0-0646-4610-bbef-f26a0c91adca)
+
 ## Components
 **1. Client:**
 * The client component represents the user interface through which users interact with the system.
@@ -83,9 +99,6 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 * The database component stores all user data, including recipes, user profiles, and authentication credentials.
 * Utilizes MongoDB, a NoSQL database, for its flexibility and scalability.
 * Data is organized into collections and documents to facilitate efficient retrieval and storage.
-
-## Interactions
-![2 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/25a60994-858a-4562-9153-f351dcd1a770)
 
 
 # Dependencies
