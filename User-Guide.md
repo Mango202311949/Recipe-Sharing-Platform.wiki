@@ -34,20 +34,102 @@ A stable internet connection is necessary to access the Recipe Sharing Platform 
 
 # User Interface Overview
 
-## Description of The Main Interface
+### Description of The Main Interface
+The main interface of the Recipe Sharing Platform is designed to be intuitive and user-friendly. Upon launching the application, users are greeted with the Home Screen, which provides easy navigation to various sections such as Home, Search, and Bookmarks.
 
-## Explanation of Menus
+### Explanation of Menus
+- **Home:** Returns to the Home Screen from any other section.
+- **Search:** Allows users to search for recipes based on keywords and filters.
+- **Bookmarks:** Displays a list of recipes that the user has bookmarked for future reference.
 
-# Features and Functionality
+## Features and Functionality
 
-# Data Input and Output
+### Home Screen
+- Welcome message introducing the platform.
+- Navigation bar to access different sections.
 
-# Trouble Shooting and FAQs
+### Search Screen
+- Search bar for entering keywords.
+- Filter options to narrow down search results by cuisine, dietary preferences, and ingredients.
+- Display of search results matching the criteria.
 
-# Tips and Best Practices
+### Recipe Details Screen
+- Detailed view of selected recipe, including title, image, description, ingredients, and instructions.
+- Options to bookmark the recipe or rate it.
 
-# User Permission and Security
+### Bookmarked Recipes Screen
+- List of all recipes the user has bookmarked.
+- Links to detailed views of bookmarked recipes.
 
-# Support and Contact Information
+## Data Input and Output
 
-# Glossary
+### Data Input
+- **Search Input:** Users can type keywords into the search bar to find recipes.
+- **Filters:** Users can select filters to refine their search results.
+- **Ratings and Reviews:** Users can rate recipes they have tried.
+
+### Data Output
+- **Search Results:** Displayed based on the user’s search input and selected filters.
+- **Recipe Details:** Comprehensive information about the selected recipe.
+- **Bookmarked Recipes:** List of recipes the user has saved for future reference.
+
+## Trouble Shooting and FAQs
+
+### Common Issues
+1. **Search Not Returning Results:**
+   - Ensure that keywords are spelled correctly.
+   - Try using different or broader keywords.
+
+2. **Bookmark Not Saving:**
+   - Check internet connection.
+   - Try refreshing the page and bookmarking again.
+
+### FAQs
+1. **How do I search for a recipe?**
+   - Use the search bar on the Search Screen and enter relevant keywords.
+
+2. **How do I bookmark a recipe?**
+   - Open the Recipe Details Screen and click the Bookmark button.
+
+3. **How do I rate a recipe?**
+   - Open the Recipe Details Screen and click the stars to rate the recipe.
+
+## Tips and Best Practices
+
+### Searching for Recipes
+- Use specific keywords to get more relevant search results.
+- Utilize filters to narrow down search results based on your preferences.
+
+### Bookmarking Recipes
+- Bookmark recipes that you frequently use or want to try in the future.
+- Organize your bookmarks by category for easy access.
+
+### Rating and Reviewing Recipes
+- Provide honest ratings based on your experience with the recipe.
+- Leave constructive feedback to help others in the community.
+
+## User Permission and Security
+
+### User Permissions
+- Currently, all users can search for and view recipes without needing an account.
+
+### Security Measures
+- Ensure a secure connection (HTTPS) is used when accessing the platform.
+
+## Support and Contact Information
+
+### Support
+If you encounter any issues or have questions, please refer to the troubleshooting section or FAQs first.
+
+### Contact Information
+For further assistance, you can reach out to our support team:
+- **Email:** support@recipesplatform.com
+- **Phone:** +962-123-4567
+
+## Glossary
+
+- **Home Screen:** The main page where users start their navigation.
+- **Search Screen:** The page where users can search for recipes.
+- **Recipe Details Screen:** The page showing detailed information about a selected recipe.
+- **Bookmark:** Saving a recipe for easy access in the future.
+- **Filter:** Options to narrow down search results based on specific criteria.
