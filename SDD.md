@@ -124,7 +124,7 @@ The Recipe Sharing Platform integrates with external services and APIs to enhanc
 
 - **Firebase Authentication:** Used for user authentication and authorization.
 - **Cloudinary:** Employed for image storage and management, particularly for recipe images.
-- **Google Maps API:** Integrated for location-based features, such as searching for recipes by cuisine.
+
 
 
 
