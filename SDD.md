@@ -33,8 +33,7 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 ## ERD 
 ![ERD](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/bfcc33ef-f7bb-4657-9e74-a966d84806e9)
 
-## Conceptual Diagram
-![conceptual diagram ](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/a200638b-04bd-4072-af28-9fe3fccc1e34)
+
 
 
 
@@ -77,7 +76,8 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 ![class diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/e6f5af68-77e7-40e1-9727-22030be318ec)
 
 ## Sequence Diagram
-![sequence diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/dcf1e1e0-0646-4610-bbef-f26a0c91adca)
+![sequence diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/e161b375-7398-4e28-87ac-2e810d8db6a9)
+
 
 ## Components
 **1. Client:**
