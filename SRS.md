@@ -32,16 +32,14 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 ![Untitled Diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/4c4a0aef-eec6-40c7-b96f-69a8b64e5a71)
 
 ## Specifications
-| Use Case ID | Use Case Name               | Description                                                                                             | Actors Involved    | Pre-conditions                        | Post-conditions                    |
-|-------------|-----------------------------|---------------------------------------------------------------------------------------------------------|--------------------|---------------------------------------|------------------------------------|
-| UC01        | Search Recipes              | Users can search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings. | Recipe Explorers   | Users are logged in to the platform. | Display list of recipes matching search criteria. |
-| UC02        | Filter and Sort Recipes     | Users can apply filters and sorting options to refine recipe search results.                            | Recipe Explorers   | Users have performed a search.       | Display refined list of recipes.   |
-| UC03        | Rate Recipes                | Users can rate recipes they have tried.                                                                | Recipe Explorers   | Users have viewed a recipe.          | Recipe rating is updated.          |
-| UC04        | Review Recipes              | Users can write reviews for recipes they have tried.                                                    | Recipe Explorers   | Users have viewed a recipe.          | Recipe review is posted.           |
-| UC05        | Bookmark Recipes            | Users can save recipes for future reference.                                                            | Recipe Explorers   | Users are logged in to the platform. | Recipe is added to user's bookmarks.|
-| UC06        | View Recipe Details         | Users can view detailed information about a recipe, including ingredients, instructions, and reviews.   | All Users          | Users have selected a recipe.        | Display detailed recipe information.|
-| UC07        | Navigate Platform           | Users can navigate through the platform easily using intuitive navigation options.                      | All Users          | Users are on the platform.           | Users successfully navigate to desired sections. |
-| UC08        | Access Platform Across Devices | Users can access the platform on various devices including iOS, Android, and major web browsers.         | All Users          | Users have internet access.          | Platform is accessible on different devices. |
+| Use Case ID | Use Case Name      | Description                                                                                           | Actors Involved  | Pre-conditions                        | Post-conditions                    |
+|-------------|--------------------|-------------------------------------------------------------------------------------------------------|------------------|---------------------------------------|------------------------------------|
+| UC01        | Search Recipes     | Users can search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings. | Recipe Explorers | Users are logged in to the platform. | Display list of recipes matching search criteria. |
+| UC02        | Rate Recipes       | Users can rate recipes they have tried.                                                              | Recipe Explorers | Users have viewed a recipe.          | Recipe rating is updated.          |
+| UC03        | Review Recipes     | Users can write reviews for recipes they have tried.                                                  | Recipe Explorers | Users have viewed a recipe.          | Recipe review is posted.           |
+| UC04        | Bookmark Recipes   | Users can save recipes for future reference.                                                          | Recipe Explorers | Users are logged in to the platform. | Recipe is added to user's bookmarks.|
+| UC05        | Share Recipes      | Admins can share recipes with users or groups within the platform.                                     | Admin            | Admin is logged in to the platform.  | Recipe is shared with specified users or groups. |
+
 
 
 
