@@ -63,11 +63,38 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 * Utilizes MongoDB, a NoSQL database, for its flexibility and scalability.
 * Data is organized into collections and documents to facilitate efficient retrieval and storage.
 
-# Design Patterns And Principles
+# Design Patterns and Principles
+
 ## Design Patterns
 
+### 1. Model-View-Controller (MVC)
+The MVC pattern is used to separate the application's concerns:
+- **Model**: Represents the data and business logic. In our platform, this includes the database schemas for `Recipe` and `User`.
+- **View**: Represents the user interface. This includes the HTML, CSS, and JavaScript that render the web and mobile interfaces.
+- **Controller**: Manages the communication between the Model and the View. It handles user input, processes it using the Model, and updates the View accordingly. `SearchManager` and `DisplayManager` act as controllers.
+
+### 2. Singleton
+The Singleton pattern is used to ensure a class has only one instance and provides a global point of access to it. In our platform, this pattern is used for:
+- **Database Connection**: Ensuring there is only one instance of the database connection throughout the application to optimize resource usage.
+
+### 3. Factory
+The Factory pattern is used to create objects without specifying the exact class of object that will be created. This pattern is useful for:
+- **Recipe Creation**: Creating different types of recipe objects (e.g., vegetarian, non-vegetarian) without changing the code that uses them.
+
+### 4. Strategy
+The Strategy pattern is used to define a family of algorithms, encapsulate each one, and make them interchangeable. In our platform, this pattern can be used for:
+- **Search Algorithms**: Different search strategies can be implemented and used by `SearchManager` without altering its code.
 
 ## Principles
+
+### 1. SOLID Principles
+
+#### Single Responsibility Principle (SRP)
+Each class in the system has a single responsibility. For instance, the `User` class handles user-related data, the `Recipe` class handles recipe-related data, `SearchManager` manages searching functionality, and `DisplayManager` manages displaying functionality.
+
+#### Open/Closed Principle (OCP)
+The system is designed to be open for extension but closed for modification. New features can be added with minimal changes to the existing codebase. For example, adding a new search algorithm involves creating a new strategy class without modifying `SearchManager`.
+
 
 
 # Data Design
