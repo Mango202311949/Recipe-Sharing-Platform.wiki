@@ -34,11 +34,12 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 ## Specifications
 | Use Case ID | Use Case Name      | Description                                                                                           | Actors Involved  | Pre-conditions                        | Post-conditions                    |
 |-------------|--------------------|-------------------------------------------------------------------------------------------------------|------------------|---------------------------------------|------------------------------------|
-| UC01        | Search Recipes     | Users can search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings. | Recipe Explorers | Users are logged in to the platform. | Display list of recipes matching search criteria. |
+| UC01        | Search Recipes     | Users can search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings. Admins can also share recipes with users or groups within the platform. | Recipe Explorers, Admin | - | Display list of recipes matching search criteria. |
 | UC02        | Rate Recipes       | Users can rate recipes they have tried.                                                              | Recipe Explorers | Users have viewed a recipe.          | Recipe rating is updated.          |
 | UC03        | Review Recipes     | Users can write reviews for recipes they have tried.                                                  | Recipe Explorers | Users have viewed a recipe.          | Recipe review is posted.           |
 | UC04        | Bookmark Recipes   | Users can save recipes for future reference.                                                          | Recipe Explorers | Users are logged in to the platform. | Recipe is added to user's bookmarks.|
-| UC05        | Share Recipes      | Admins can share recipes with users or groups within the platform.                                     | Admin            | Admin is logged in to the platform.  | Recipe is shared with specified users or groups. |
+| UC05        | Share Recipes      | Admins can share recipes with users or groups within the platform without needing to sign in.          | Admin            | -                                      | Recipe is shared with specified users or groups. |
+
 
 
 
