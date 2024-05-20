@@ -73,7 +73,8 @@ The scope of this document encompasses the design aspects of the Recipe Sharing 
 ![1 drawio](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/936435cf-de16-4a5f-8789-f95e4fdb1ac3)
 
 ## Class Diagram
-![class diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/e6f5af68-77e7-40e1-9727-22030be318ec)
+![last class diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/06f3d9e2-df36-4083-9cc9-297fbc05c25d)
+
 
 ## Sequence Diagram
 ![sequence diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/e161b375-7398-4e28-87ac-2e810d8db6a9)
