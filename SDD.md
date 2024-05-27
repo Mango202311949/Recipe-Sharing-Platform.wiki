@@ -1,11 +1,9 @@
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [Purpose](#Purpose)
-3. [Scope](#Scope)
-4. [Architectural Design](#Architectural-Design)
-5. [Design Patterns and Principles](#Design-Patterns-and-Principles)
-6. [Data Design](#Data-Design)
-7. [UI Design](#UI-Design)
+2. [Architectural Design](#Architectural-Design)
+3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
+4. [Data Design](#Data-Design)
+5. [UI Design](#UI-Design)
 
 
 
