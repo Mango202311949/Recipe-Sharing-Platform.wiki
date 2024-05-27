@@ -4,6 +4,7 @@
 3. [Design Patterns and Principles](#Design-Patterns-and-Principles)
 4. [Data Design](#Data-Design)
 5. [UI Design](#UI-Design)
+6. [Dependencies](#Dependencies)
 
 
 
