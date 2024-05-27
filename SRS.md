@@ -35,13 +35,58 @@ In the new age of culinary universe, the sharing of recipes from generation to g
 ![Untitled Diagram](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/4c4a0aef-eec6-40c7-b96f-69a8b64e5a71)
 
 ## Specifications
-| Use Case ID | Use Case Name      | Description                                                                                           | Actors Involved  | Pre-conditions                        | Post-conditions                    |
-|-------------|--------------------|-------------------------------------------------------------------------------------------------------|------------------|---------------------------------------|------------------------------------|
-| UC01        | Search Recipes     | Users can search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings. Admins can also share recipes with users or groups within the platform. | Recipe Explorers, Admin | - | Display list of recipes matching search criteria. |
-| UC02        | Rate Recipes       | Users can rate recipes they have tried.                                                              | Recipe Explorers | Users have viewed a recipe.          | Recipe rating is updated.          |
-| UC03        | Review Recipes     | Users can write reviews for recipes they have tried.                                                  | Recipe Explorers | Users have viewed a recipe.          | Recipe review is posted.           |
-| UC04        | Bookmark Recipes   | Users can save recipes for future reference.                                                          | Recipe Explorers | Users are logged in to the platform. | Recipe is added to user's bookmarks.|
-| UC05        | Share Recipes      | Admins can share recipes with users or groups within the platform using the real database application. | Admin            | -                                      | Recipe is shared with specified users or groups. |
+Use Case Table: UC01 - Search Recipes
+| Field             | Details                                                                                           |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| **Use Case ID**   | UC01                                                                                              |
+| **Use Case Name** | Search Recipes                                                                                    |
+| **Description**   | Users can search for recipes based on various criteria such as cuisine, dietary preferences, ingredients, and user ratings. Admins can also share recipes with users or groups within the platform. |
+| **Actors Involved** | Recipe Explorers, Admin                                                                          |
+| **Pre-conditions** | -                                                                                                |
+| **Post-conditions** | Display list of recipes matching search criteria.                                                |
+
+
+Use Case Table: UC02 - Rate Recipes
+| Field             | Details                                                                                           |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| **Use Case ID**   | UC02                                                                                              |
+| **Use Case Name** | Rate Recipes                                                                                      |
+| **Description**   | Users can rate recipes they have tried.                                                           |
+| **Actors Involved** | Recipe Explorers                                                                                 |
+| **Pre-conditions** | Users have viewed a recipe.                                                                      |
+| **Post-conditions** | Recipe rating is updated.                                                                       |
+
+Use Case Table: UC03 - Review Recipes
+| Field             | Details                                                                                           |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| **Use Case ID**   | UC03                                                                                              |
+| **Use Case Name** | Review Recipes                                                                                    |
+| **Description**   | Users can write reviews for recipes they have tried.                                              |
+| **Actors Involved** | Recipe Explorers                                                                                 |
+| **Pre-conditions** | Users have viewed a recipe.                                                                      |
+| **Post-conditions** | Recipe review is posted.                                                                        |
+
+Use Case Table: UC04 - Bookmark Recipes
+| Field             | Details                                                                                           |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| **Use Case ID**   | UC04                                                                                              |
+| **Use Case Name** | Bookmark Recipes                                                                                  |
+| **Description**   | Users can save recipes for future reference.                                                      |
+| **Actors Involved** | Recipe Explorers                                                                                 |
+| **Pre-conditions** | Users are logged in to the platform.                                                             |
+| **Post-conditions** | Recipe is added to user's bookmarks.                                                            |
+
+Use Case Table: UC05 - Share Recipes
+| Field             | Details                                                                                           |
+|-------------------|---------------------------------------------------------------------------------------------------|
+| **Use Case ID**   | UC05                                                                                              |
+| **Use Case Name** | Share Recipes                                                                                     |
+| **Description**   | Admins can share recipes with users or groups within the platform using the real database application. |
+| **Actors Involved** | Admin                                                                                           |
+| **Pre-conditions** | -                                                                                                |
+| **Post-conditions** | Recipe is shared with specified users or groups.                                                |
+
+
 
 
 
