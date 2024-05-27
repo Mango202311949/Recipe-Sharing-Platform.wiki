@@ -3,7 +3,7 @@
 2. [Purpose](#Purpose)
 3. [Scope](#Scope)
 4. [Architectural Design](#Architectural-Design)
-5. [Design Patterns and Principles] (#Design-Patterns-and-Principles)
+5. [Design Patterns and Principles](#Design-Patterns-and-Principles)
 6. [Data Design](#Data-Design)
 7. [UI Design](#UI-Design)
 
