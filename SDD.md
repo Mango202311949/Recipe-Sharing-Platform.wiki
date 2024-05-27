@@ -140,8 +140,11 @@ The system is designed to be open for extension but closed for modification. New
 
 
 ## Prototype
-![prototype](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/e35ed9e1-ce2a-4870-826e-85a37b1ef483)
 
+![home](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/153d580d-ffcc-48c8-a056-0086236019ac)
+![search](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/6e1f4e40-ca64-43cd-a5c8-49dfe12569d0)
+![recipe details](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/3e3d461f-a1ac-4eb8-aee6-11b9e43bb45b)
+![bookmarked](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/8857901b-82f6-4efa-82c3-9e8a2bc599e0)
 
 
 
