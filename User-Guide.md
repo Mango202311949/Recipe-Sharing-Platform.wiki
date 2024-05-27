@@ -55,9 +55,11 @@ The main interface of the Recipe Sharing Platform is designed to be intuitive an
 - Step 1
 ![1](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/c98417d8-d43c-4ff6-a6d0-d7318cf3e77b)
 - Step 2
-![3](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/ab93c64c-8143-4e06-b80a-ad66c85ef0bd)
+![2 search](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/92b017bf-7842-4e11-9e30-c780342b7961)
+
 - Step 3
-![4 ](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/7854a7e8-09c0-48eb-a3ac-3fe6a5bcaf4a)
+![3 search](https://github.com/Mango202311949/Recipe-Sharing-Platform/assets/163286922/9ab0f725-ffaa-441d-9341-8e722838dccd)
+
 
 - How to bookmark a recipe.
 - Step 1
