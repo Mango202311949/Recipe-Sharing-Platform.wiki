@@ -2,9 +2,10 @@
 1. [Introduction](#Introduction)
 2. [Purpose](#Purpose)
 3. [Scope](#Scope)
-4. [Data Design](#Data-Design)
-5. [UI Design](#UI-Design)
-6. [Architectural Design](#Architectural-Design)
+4. [Architectural Design](#Architectural-Design)
+5. [Data Design](#Data-Design)
+6. [UI Design](#UI-Design)
+
 
 
   
